@@ -70,6 +70,7 @@ https://github.com/ShadowOne333/Metroid-Fusion-Redux
 4. **Original Gallery Unlocks** - Fusion Redux makes all the Gallery Images available right from the start on a fresh save. This patch undoes that, and keeps both the Gallery and all the images locked until the proper requirements for each one is made appropriately, for those that want to unlock them on their own.
 *NOTE:* Be sure to apply this patch BEFORE starting your game!
 This will only take effect on a fresh save file, meaning without a save file created by the emulator/hardware!
+5. **Sound Improvement** - Makes the music run at a higher frequency from 10kHz to 21Khz. **WARNING:** Using this patch causes slowdowns in game!!!
 
 -------------------
 
